@@ -1,12 +1,10 @@
 <div align="center">
 
 ```
-  ██████╗ ██╗  ██╗███╗   ██╗ █████╗ ███╗   ███╗███╗   ██╗███╗   ███╗ █████╗ ███████╗██╗   ██╗ █████╗ ███╗   ██╗    ███╗   ███╗ █████╗ ██╗  ██╗
-  ██╔══██╗██║  ██║████╗  ██║██╔══██╗████╗ ████║████╗  ██║████╗ ████║██╔══██╗╚══███╔╝╚██╗ ██╔╝██╔══██╗████╗  ██║    ████╗ ████║██╔══██╗╚██╗██╔╝
-  ██████╔╝███████║██╔██╗ ██║███████║██╔████╔██║██╔██╗ ██║██╔████╔██║███████║  ███╔╝  ╚████╔╝ ███████║██╔██╗ ██║    ██╔████╔██║███████║ ╚███╔╝
-  ██╔══██╗██╔══██║██║╚██╗██║██╔══██║██║╚██╔╝██║██║╚██╗██║██║╚██╔╝██║██╔══██║ ███╔╝    ╚██╔╝  ██╔══██║██║╚██╗██║    ██║╚██╔╝██║██╔══██║ ██╔██╗
-  ██████╔╝██║  ██║██║ ╚████║██║  ██║██║ ╚═╝ ██║██║ ╚████║██║ ╚═╝ ██║██║  ██║███████╗   ██║   ██║  ██║██║ ╚████║    ██║ ╚═╝ ██║██║  ██║██╔╝ ██╗
-  ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═══╝╚═╝  ╚═╝╚═╝     ╚═╝╚═╝  ╚═══╝╚═╝     ╚═╝╚═╝  ╚═╝╚══════╝   ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═══╝    ╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝
+  ┌────────────────────────────────────────────────────┐
+  │   F A R B O D                                      │
+  │   root@farbod  ·  builder  ·  hacker-green        │
+  └────────────────────────────────────────────────────┘
 ```
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2800&pause=900&color=00FF9C&center=true&vCenter=true&width=680&lines=root%40profile%3A~%23+./boot.sh;Building+tiny+things+in+Rust;Custom+shells+%2B+custom+OSes;Persian-first+open+source;root%40profile%3A~%23+_)](https://github.com/bhnamnmazyan-max)
@@ -17,7 +15,7 @@
 ![encryption](https://img.shields.io/badge/encryption-RSA--4096-00FF9C?style=for-the-badge&labelColor=0d1117)
 ![faction](https://img.shields.io/badge/faction-NULL-8957e5?style=for-the-badge&labelColor=0d1117)
 
-[![GitHub](https://img.shields.io/badge/GitHub-bhnamnmazyan--max-181717?style=flat-square&logo=github)](https://github.com/bhnamnmazyan-max)
+[![GitHub](https://img.shields.io/badge/GitHub-Farbod-181717?style=flat-square&logo=github)](https://github.com/bhnamnmazyan-max)
 [![Visitors](https://komarev.com/ghpvc/?username=bhnamnmazyan-max&label=PROFILE+VIEWS&color=00FF9C&style=flat-square&labelColor=0d1117)](https://github.com/bhnamnmazyan-max)
 ![Followers](https://img.shields.io/github/followers/bhnamnmazyan-max?label=FOLLOWERS&style=flat-square&color=00FF9C&labelColor=0d1117)
 ![Stars](https://img.shields.io/github/stars/bhnamnmazyan-max?label=TOTAL+STARS&style=flat-square&color=00FF9C&labelColor=0d1117)
@@ -25,7 +23,7 @@
 </div>
 
 ```ansi
-┌─[root@profile]─[~]
+┌─[root@farbod]─[~]
 └──╼ $ ./boot.sh --silent
 
 [OK]   kernel.......... loaded
@@ -45,7 +43,7 @@
 
 ```bash
 $ whoami
-bhnamnmazyan-max
+Farbod
 
 $ cat /etc/profile.d/about.txt
 ```
@@ -139,13 +137,13 @@ with badges, build steps, project layout and roadmap.
 ---
 
 ```ansi
-┌─[root@profile]─[~]
+┌─[root@farbod]─[~]
 └──╼ $ echo "🇮🇷 نسخهٔ فارسی"
 ```
 
 ## 🇮🇷 دربارهٔ من
 
-من **bhnamnmazyan-max** هستم — کسی که همه‌چیز را از صفر می‌سازد.
+من **فربد** هستم — کسی که همه‌چیز را از صفر می‌سازد.
 
 - 🦀 **اولویت Rust.** اگر کامپایل شد، معمولاً کار می‌کند. وقتی ممکن است فقط `std`.
 - 🐧 **سازندهٔ سیستم‌عامل.** توزیع‌های لینوکسِ خیلی سبک و ایمیج‌های بوت‌شدنی از سورس.
@@ -160,9 +158,9 @@ with badges, build steps, project layout and roadmap.
 ---
 
 ```ansi
-┌─[root@profile]─[~]
+┌─[root@farbod]─[~]
 └──╼ $ echo "contact"
-      →  GitHub : @bhnamnmazyan-max
+      →  GitHub : @Farbod
       →  network: null
       →  status : always building
 ```
@@ -173,7 +171,7 @@ with badges, build steps, project layout and roadmap.
 
 <br>
 
-**`root@profile:~# exit`**
+**`root@farbod:~# exit`**
 
 *made with 🖤 and `std`*
 
